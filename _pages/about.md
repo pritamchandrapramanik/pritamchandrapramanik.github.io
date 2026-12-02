@@ -30,5 +30,3 @@ I am a research scholar at TCG CREST, Kolkata. My research interests lie in comb
 
 - Combinatorial Topology
 - Graph Theory
-
-This website is a platform to share my research work, mathematical notes and academic experiences.
