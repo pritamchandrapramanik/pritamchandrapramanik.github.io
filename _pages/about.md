@@ -11,7 +11,12 @@ profile:
   more_info: >
     <p>TCG CREST</p>
     <p>Kolkata, India</p>
-
+    <br>
+    <p><strong>Personal Email:</strong></p>
+    <p><a href="mailto:pcpramanik.math@gmail.com">pcpramanik.math@gmail.com</a></p>
+    <br>
+    <p><strong>Institutional Email:</strong></p>
+    <p><a href="mailto:pritam.pramanik.80@tcgcrest.org">pritam.pramanik.80@tcgcrest.org</a></p>
 selected_papers: false
 social: true
 
