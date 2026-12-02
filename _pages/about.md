@@ -13,7 +13,7 @@ profile:
     <p>Kolkata, India</p>
 
 selected_papers: false
-social: false
+social: true
 
 announcements:
   enabled: false
@@ -26,12 +26,9 @@ Welcome to my academic website!
 
 I am a research scholar at TCG CREST, Kolkata. My research interests lie in combinatorial topology and graph theory.
 
-I am particularly interested in combinatorial approaches to topological problems and discrete Morse theory.
-
 ### Research Interests
 
 - Combinatorial Topology
-- Discrete Morse Theory
 - Graph Theory
 
 This website is a platform to share my research work, mathematical notes and academic experiences.
