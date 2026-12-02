@@ -32,3 +32,12 @@ Welcome to my academic website!
 
 - Combinatorial Topology
 - Graph Theory
+<style>
+  #search-toggle .nav-link {
+    font-size: 0 !important;
+  }
+
+  #search-toggle .fa-magnifying-glass {
+    font-size: 1rem !important;
+  }
+</style>
