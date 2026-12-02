@@ -28,9 +28,6 @@ latest_posts:
 ---
 
 Welcome to my academic website!
-
-I am a research scholar at TCG CREST, Kolkata. My research interests lie in combinatorial topology and graph theory.
-
 ### Research Interests
 
 - Combinatorial Topology
