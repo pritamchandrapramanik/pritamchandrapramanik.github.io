@@ -30,7 +30,7 @@ permalink: /
 </p>
 
 ## Research Interests
-
+<p style="text-align: center;">
 - Combinatorial Topology
 - Graph Theory
 
