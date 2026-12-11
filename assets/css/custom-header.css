@@ -4,6 +4,8 @@
 
 body {
     padding-top: 0 !important;
+    --global-bg-color: #f5f5f5;
+    background-color: var(--global-bg-color) !important;
 }
 
 .academic-header,
