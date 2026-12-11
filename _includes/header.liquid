@@ -1,6 +1,6 @@
 <header>
 <link rel="stylesheet"
-      href="{{ '/assets/css/custom-header.css' | relative_url }}">
+      href="{{ '/assets/css/custom-header.css' | relative_url }}?v=3">
 
 <div class="academic-header">
 
@@ -61,7 +61,7 @@
         <span class="icon-bar bottom-bar"></span>
       </button>
 
-      <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav">
+     <div class="academic-nav-panel" id="navbarNav">
         <ul class="navbar-nav navbar-menu-list flex-nowrap">
           {% for page in site.pages %}
             {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
