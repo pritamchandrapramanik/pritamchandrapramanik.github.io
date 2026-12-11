@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: Wall
 permalink: /wall/
 nav: true
