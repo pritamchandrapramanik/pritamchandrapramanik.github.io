@@ -191,7 +191,7 @@ progress,
     flex-wrap: nowrap !important;
 
     align-items: center;
-    justify-content: flex-start !important;
+    justify-content: center !important;
 
     width: max-content !important;
     min-width: 100%;
@@ -332,8 +332,9 @@ progress,
     }
 
     #navbar .navbar-menu-list {
-        gap: 4px;
-        padding: 0 8px !important;
+    justify-content: flex-start !important;
+    gap: 4px;
+    padding: 0 8px !important;
     }
 
     #navbar .nav-link {
