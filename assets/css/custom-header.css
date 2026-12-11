@@ -36,7 +36,7 @@ progress {
     width: 100%;
     height: auto;
     background-color: #10243b;
-    border-radius: 0 0 12px 12px !important;
+    border-radius: 0 !important;
 }
 
 /* Profile section */
@@ -364,9 +364,4 @@ progress {
         padding-left: 40px;
         padding-right: 40px;
     }
-}
-/* Remove rounded corners from the cover photograph */
-
-.academic-cover {
-    border-radius: 0 !important;
 }
