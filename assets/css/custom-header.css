@@ -271,3 +271,25 @@ progress,
         text-align: left;
     }
 }
+/* Full-width desktop layout */
+
+@media (min-width: 992px) {
+
+    .academic-header,
+    #navbar,
+    #navbar > .container,
+    body > .container {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    body > .container {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .academic-profile {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+}
