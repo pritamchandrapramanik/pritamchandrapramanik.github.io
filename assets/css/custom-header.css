@@ -1,0 +1,129 @@
+/* Common academic header */
+
+.academic-header {
+    max-width: 930px;
+    margin: 0 auto;
+}
+
+/* Cover photograph */
+
+.academic-cover {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: #10243b;
+    border-radius: 0 0 12px 12px;
+}
+
+/* Profile section */
+
+.academic-profile {
+    position: relative;
+    padding: 1px 25px 20px;
+}
+
+/* Circular profile photograph */
+
+.academic-profile-photo {
+    display: block;
+    position: relative;
+    width: 160px;
+    height: 160px;
+    margin-top: -80px;
+    margin-bottom: 15px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--global-bg-color, white);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Full name */
+
+.academic-profile h1 {
+    font-size: 34px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+/* Biography */
+
+.academic-profile p {
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Navigation menu */
+
+#navbar {
+    position: static !important;
+    max-width: 930px;
+    margin: 0 auto;
+    border-top: 1px solid #dddddd;
+    border-bottom: 1px solid #dddddd;
+    box-shadow: none !important;
+}
+
+#navbar .navbar-brand {
+    display: none !important;
+}
+
+#navbar .navbar-toggler {
+    display: none !important;
+}
+
+#navbar .navbar-collapse {
+    display: flex !important;
+    overflow-x: auto;
+}
+
+#navbar .navbar-nav {
+    flex-direction: row !important;
+    gap: 15px;
+}
+
+#navbar .nav-item {
+    flex-shrink: 0;
+}
+
+#navbar .nav-link {
+    font-weight: 500;
+    font-size: 16px;
+    padding: 12px 10px;
+}
+
+#navbar .nav-item.active .nav-link {
+    color: #1877f2;
+    border-bottom: 3px solid #1877f2;
+}
+
+/* Mobile screen */
+
+@media (max-width: 576px) {
+
+    .academic-profile {
+        padding: 1px 15px 15px;
+    }
+
+    .academic-profile-photo {
+        width: 110px;
+        height: 110px;
+        margin-top: -55px;
+    }
+
+    .academic-profile h1 {
+        font-size: 26px;
+    }
+
+    .academic-profile p {
+        font-size: 16px;
+    }
+
+    #navbar .navbar-nav {
+        gap: 5px;
+    }
+
+    #navbar .nav-link {
+        font-size: 14px;
+        padding: 10px 8px;
+    }
+}
