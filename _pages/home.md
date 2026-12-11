@@ -18,11 +18,11 @@ permalink: /
     <strong>Discrete Morse Theory</strong>.
     Introduced by Robin Forman as a <strong>combinatorial counterpart of classical
     Morse theory</strong> on smooth manifolds, discrete Morse theory provides a
-    framework for studying the homotopy type and computing the homology
+    framework for studying the <strong>homotopy type</strong> and computing the <strong>homology</strong>
     of cell complexes. Its applications, however, extend beyond the
     study of topological invariants to a
-    <strong>wide range of problems in topological combinatorics</strong>.
-    My current research focuses on exploring <strong>problems in combinatorial
+  wide range of problems in   <strong>topological combinatorics</strong>.
+    My current research focuses on exploring problems in <strong>combinatorial
     and algebraic topology</strong> from the
     <strong>perspective of discrete Morse theory</strong>,
     with particular emphasis on developing
