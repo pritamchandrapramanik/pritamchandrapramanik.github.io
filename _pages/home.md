@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: about
 title: Home
 permalink: /
 subtitle: Research Scholar at TCG CREST
