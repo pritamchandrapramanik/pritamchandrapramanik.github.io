@@ -32,9 +32,9 @@ permalink: /
 <h2>Research Interests</h2>
 
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; margin: 20px 0;">
-    <span>Combinatorial Topology</span>
+    <span><strong>Combinatorial Topology</strong></span>
     <span>•</span>
-    <span>Graph Theory</span>
+    <span><strong>Graph Theory</strong></span>
 </div>
 
 <h2>Research Motto</h2>
