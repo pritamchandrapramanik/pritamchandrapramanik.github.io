@@ -1,4 +1,26 @@
 <header>
+<link rel="stylesheet"
+      href="{{ '/assets/css/custom-header.css' | relative_url }}">
+
+<div class="academic-header">
+
+  <img class="academic-cover"
+       src="{{ '/assets/img/cover.png' | relative_url }}"
+       alt="What I cannot create, I do not understand. — Richard P. Feynman">
+
+  <div class="academic-profile">
+
+    <img class="academic-profile-photo"
+         src="{{ '/assets/img/profile.jpg' | relative_url }}"
+         alt="Pritam Chandra Pramanik">
+
+    <h1>Pritam Chandra Pramanik</h1>
+
+    <p>PhD Research Scholar</p>
+
+  </div>
+
+</div>
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
