@@ -1,13 +1,13 @@
 ---
-layout: about
-title: about
+layout: Home
+title: Home
 permalink: /
 subtitle: Research Scholar at TCG CREST
 
 profile:
-  align: right
+  align: left
   image: profile.jpg
-  image_circular: false
+  image_circular: true
   more_info: >
     <p>TCG CREST</p>
     <p>Kolkata, India</p>
