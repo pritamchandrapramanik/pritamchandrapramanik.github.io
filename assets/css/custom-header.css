@@ -290,8 +290,9 @@ progress {
 
     /* Cover photograph */
 
-    .academic-cover.academic-cover-banner {
-        height: 120px;
+   .academic-cover.academic-cover-banner {
+    height: 120px;
+    background-position: 75% center;
     }
 
     /* Quotation */
@@ -301,7 +302,7 @@ progress {
     }
 
     .cover-quotation p {
-        font-size: 20px;
+        font-size: 18px;
     }
 
     .cover-quotation span {
