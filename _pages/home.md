@@ -7,23 +7,23 @@ permalink: /
     👋 Welcome to my homepage!
 </h1>
 <p style="text-align: justify; line-height: 1.8; text-indent: 40px;">
-    I am currently pursuing my PhD in Mathematics at the
-    <strong>Translational Research in Mathematics (TRIM)</strong> group,
-    <strong>Institute for Advancing Intelligence (IAI), TCG CREST</strong>,
+    I am currently pursuing my <strong>PhD in Mathematics<strong> at the
+    <strong>Translational Research in Mathematics (TRIM) group,
+    Institute for Advancing Intelligence (IAI), TCG CREST</strong>,
     Kolkata, India, under the supervision of
     <strong>Dr. Sajal Kumar Mukherjee</strong>.
     My broad research interests lie in the areas of
-    <strong>Graph Theory, Combinatorics, and Algebraic Topology</strong>.
+    <strong>Graph Theory, Combinatorics<strong>, and <strong>Algebraic Topology</strong>.
     Recently, I have developed a particular interest in
     <strong>Discrete Morse Theory</strong>.
-    Introduced by Robin Forman as a combinatorial counterpart of classical
-    Morse theory on smooth manifolds, discrete Morse theory provides a
+    Introduced by Robin Forman as a <strong>combinatorial counterpart of classical
+    Morse theory<strong> on smooth manifolds, discrete Morse theory provides a
     framework for studying the homotopy type and computing the homology
     of cell complexes. Its applications, however, extend beyond the
     study of topological invariants to a
     <strong>wide range of problems in topological combinatorics</strong>.
-    My current research focuses on exploring problems in combinatorial
-    and algebraic topology from the
+    My current research focuses on exploring <strong>problems in combinatorial
+    and algebraic topology<strong> from the
     <strong>perspective of discrete Morse theory</strong>,
     with particular emphasis on developing
     <strong>constructive combinatorial approaches</strong>.
