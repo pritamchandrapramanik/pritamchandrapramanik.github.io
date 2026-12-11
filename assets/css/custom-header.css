@@ -52,9 +52,9 @@ progress,
 .academic-profile-photo {
     display: block;
     position: relative;
-    width: 190px !important;
-    height: 190px !important;
-    margin-top: -95px !important;
+    width: 220px !important;
+    height: 220px !important;
+    margin-top: -1255px !important;
     margin-bottom: 15px;
 
     object-fit: cover;
@@ -317,7 +317,7 @@ progress,
 
     .academic-profile {
         display: grid;
-        grid-template-columns: 190px minmax(0, 1fr) 190px;
+        grid-template-columns: 220px minmax(0, 1fr) 220px;
         align-items: end;
         gap: 20px;
         padding: 1px 25px 20px;
