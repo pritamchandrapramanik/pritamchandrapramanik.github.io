@@ -1,5 +1,5 @@
 /* ========================================
-   GENERAL WEBSITE LAYOUT
+   1. GENERAL WEBSITE LAYOUT
    ======================================== */
 
 body {
@@ -13,7 +13,7 @@ body > .container {
     max-width: 1100px !important;
 }
 
-/* Remove reading progress bar */
+/* Hide reading progress bar */
 
 progress {
     display: none !important;
@@ -21,7 +21,7 @@ progress {
 
 
 /* ========================================
-   ACADEMIC HEADER
+   2. ACADEMIC HEADER
    ======================================== */
 
 .academic-header {
@@ -29,105 +29,17 @@ progress {
     margin: 0 auto;
 }
 
-/* Cover photograph */
+
+/* ========================================
+   3. COVER PHOTOGRAPH
+   ======================================== */
 
 .academic-cover {
     display: block;
     width: 100%;
-    height: auto;
     background-color: #10243b;
     border-radius: 0 !important;
 }
-
-/* Profile section */
-
-.academic-profile {
-    position: relative;
-    padding: 1px 25px 20px;
-}
-
-/* Circular profile photograph */
-
-.academic-profile-photo {
-    display: block;
-    position: relative;
-    width: 220px !important;
-    height: 220px !important;
-    margin-top: -1255px !important;
-    margin-bottom: 15px;
-
-    object-fit: cover;
-    border-radius: 50%;
-
-    border: 5px solid var(--global-bg-color, white);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-}
-
-/* Full name */
-
-.academic-profile h1 {
-    font-size: 34px;
-    font-weight: 700;
-    margin: 0 0 5px;
-}
-
-/* Biography */
-
-.academic-profile p {
-    font-size: 18px;
-    margin: 0;
-}
-
-
-/* ========================================
-   NAVIGATION MENU
-   ======================================== */
-
-#navbar {
-    position: static !important;
-    width: 100%;
-    margin: 0 auto;
-    padding: 0;
-
-    border-top: 1px solid #dddddd;
-    border-bottom: 1px solid #dddddd;
-
-    box-shadow: none !important;
-}
-
-/* Hide original website title and hamburger menu */
-
-#navbar .navbar-brand,
-#navbar .navbar-toggler {
-    display: none !important;
-}
-
-/* Keep navigation visible on every screen */
-
-#navbar > .container {
-    display: block !important;
-    width: 100%;
-}
-
-#navbar #navbarNav {
-    display: block !important;
-    position: static !important;
-
-    visibility: visible !important;
-    opacity: 1 !important;
-
-    width: 100% !important;
-    height: auto !important;
-    max-height: none !important;
-
-    overflow-x: auto !important;
-    overflow-y: hidden !important;
-
-    transform: none !important;
-}
-/* ========================================
-   STATIC COVER WITH INDEPENDENT QUOTATION
-   ======================================== */
 
 .academic-cover.academic-cover-banner {
     position: relative;
@@ -148,14 +60,18 @@ progress {
     justify-content: center;
 }
 
-/* Quotation */
+
+/* ========================================
+   4. COVER QUOTATION
+   ======================================== */
 
 .cover-quotation {
     position: relative;
     text-align: center;
     padding: 15px 25px;
 
-    font-family: "Roboto", sans-serif;
+    font-family: "Times New Roman", "Liberation Serif", serif;
+
     color: white !important;
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
 }
@@ -178,25 +94,92 @@ progress {
     font-size: 22px;
 }
 
-/* Mobile layout */
 
-@media (max-width: 767px) {
+/* ========================================
+   5. PROFILE SECTION
+   ======================================== */
 
-    .academic-cover.academic-cover-banner {
-        height: 150px;
-    }
+.academic-profile {
+    position: relative;
+    padding: 1px 25px 20px;
+}
 
-    .cover-quotation {
-        padding: 10px 12px 35px;
-    }
+/* Circular profile photograph */
 
-    .cover-quotation p {
-        font-size: 20px;
-    }
+.academic-profile-photo {
+    display: block;
+    position: relative;
 
-    .cover-quotation span {
-        font-size: 14px;
-    }
+    width: 220px !important;
+    height: 220px !important;
+
+    margin-top: -125px !important;
+    margin-bottom: 15px;
+
+    object-fit: cover;
+    border-radius: 50%;
+
+    border: 5px solid var(--global-bg-color, white);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Full name */
+
+.academic-profile h1 {
+    font-family: "Roboto", sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+
+/* ========================================
+   6. NAVIGATION MENU
+   ======================================== */
+
+#navbar {
+    position: static !important;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+
+    border-top: 1px solid #dddddd;
+    border-bottom: 1px solid #dddddd;
+
+    box-shadow: none !important;
+}
+
+/* Hide original website title and hamburger menu */
+
+#navbar .navbar-brand,
+#navbar .navbar-toggler {
+    display: none !important;
+}
+
+/* Navigation container */
+
+#navbar > .container {
+    display: block !important;
+    width: 100%;
+}
+
+/* Keep navigation visible on every screen */
+
+#navbar #navbarNav {
+    display: block !important;
+    position: static !important;
+
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+
+    transform: none !important;
 }
 
 /* Horizontal navigation tabs */
@@ -217,7 +200,7 @@ progress {
     gap: 15px;
 }
 
-/* Individual navigation items */
+/* Navigation items */
 
 #navbar .navbar-menu-list > li {
     flex-shrink: 0 !important;
@@ -225,9 +208,12 @@ progress {
 
 #navbar .nav-link {
     display: block !important;
+
     font-weight: 500;
     font-size: 16px;
+
     padding: 12px 10px !important;
+
     white-space: nowrap;
     border-bottom: 3px solid transparent;
 }
@@ -241,82 +227,16 @@ progress {
 
 
 /* ========================================
-   MOBILE WEBSITE LAYOUT
+   7. DESKTOP PROFILE LAYOUT
    ======================================== */
-
-@media (max-width: 767px) {
-
-    .academic-cover {
-        border-radius: 0 !important;
-    }
-
-    .academic-profile {
-        padding: 1px 15px 15px;
-    }
-
-    .academic-profile-photo {
-        width: 110px !important;
-        height: 110px !important;
-        margin-top: -55px !important;
-    }
-
-    .academic-profile h1 {
-        font-size: 26px;
-    }
-
-    .academic-profile p {
-        font-size: 16px;
-    }
-
-    #navbar > .container {
-        padding: 0 !important;
-    }
-
-    #navbar .navbar-menu-list {
-        gap: 4px;
-        padding: 0 8px !important;
-    }
-
-    #navbar .nav-link {
-        font-size: 14px !important;
-        padding: 12px 10px !important;
-    }
-
-    /* Hide horizontal scrollbar while allowing swiping */
-
-    #navbar #navbarNav {
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
-    }
-
-    #navbar #navbarNav::-webkit-scrollbar {
-        display: none;
-    }
-}
-/* Compact cover photograph on desktop */
-
-@media (min-width: 768px) {
-    .academic-cover {
-        height: 240px;
-        object-fit: cover;
-        object-position: center 35%;
-    }
-}
-
-/* Name font */
-
-.academic-profile h1 {
-    font-family: "Roboto", sans-serif;
-    font-weight: 700;
-}
-
-/* Desktop profile layout */
 
 @media (min-width: 768px) {
 
     .academic-profile {
         display: grid;
+
         grid-template-columns: 220px minmax(0, 1fr) 220px;
+
         align-items: end;
         gap: 20px;
         padding: 1px 25px 20px;
@@ -328,22 +248,15 @@ progress {
 
     .academic-profile h1 {
         font-size: clamp(28px, 3.5vw, 42px);
-        font-weight: 700;
         text-align: center;
         margin: 0 0 15px;
     }
 }
 
-/* Mobile profile layout */
 
-@media (max-width: 767px) {
-
-    .academic-profile h1 {
-        font-size: 28px;
-        text-align: left;
-    }
-}
-/* Full-width desktop layout */
+/* ========================================
+   8. FULL-WIDTH DESKTOP LAYOUT
+   ======================================== */
 
 @media (min-width: 992px) {
 
@@ -363,5 +276,78 @@ progress {
     .academic-profile {
         padding-left: 40px;
         padding-right: 40px;
+    }
+}
+
+
+/* ========================================
+   9. MOBILE WEBSITE LAYOUT
+   ======================================== */
+
+@media (max-width: 767px) {
+
+    /* Cover photograph */
+
+    .academic-cover.academic-cover-banner {
+        height: 150px;
+    }
+
+    /* Quotation */
+
+    .cover-quotation {
+        padding: 10px 12px 35px;
+    }
+
+    .cover-quotation p {
+        font-size: 20px;
+    }
+
+    .cover-quotation span {
+        font-size: 14px;
+    }
+
+    /* Profile section */
+
+    .academic-profile {
+        padding: 1px 15px 15px;
+    }
+
+    .academic-profile-photo {
+        width: 110px !important;
+        height: 110px !important;
+
+        margin-top: -55px !important;
+    }
+
+    .academic-profile h1 {
+        font-size: 28px;
+        text-align: left;
+    }
+
+    /* Navigation */
+
+    #navbar > .container {
+        padding: 0 !important;
+    }
+
+    #navbar .navbar-menu-list {
+        gap: 4px;
+        padding: 0 8px !important;
+    }
+
+    #navbar .nav-link {
+        font-size: 14px !important;
+        padding: 12px 10px !important;
+    }
+
+    /* Horizontally scrollable navigation */
+
+    #navbar #navbarNav {
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    #navbar #navbarNav::-webkit-scrollbar {
+        display: none;
     }
 }
