@@ -139,8 +139,7 @@ body {
 
 /* Remove the reading progress bar */
 
-progress,
-.progress-container {
+progress {
     display: none !important;
 }
 
