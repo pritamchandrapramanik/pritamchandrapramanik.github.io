@@ -4,7 +4,7 @@
 
 body {
     padding-top: 0 !important;
-    --global-bg-color: #f5f5f5;
+    --global-bg-color: #eeeeee;
     background-color: var(--global-bg-color) !important;
 }
 
@@ -291,7 +291,7 @@ progress {
     /* Cover photograph */
 
     .academic-cover.academic-cover-banner {
-        height: 150px;
+        height: 120px;
     }
 
     /* Quotation */
