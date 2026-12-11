@@ -19,8 +19,6 @@ With Anupam Mondal and Sajal Mukherjee.
 
 **DOI:** [10.1016/j.aam.2026.103094](https://doi.org/10.1016/j.aam.2026.103094)
 
-**arXiv:** [2502.06520](https://arxiv.org/abs/2502.06520)
-
 ---
 
 ### 2. A note on an application of discrete Morse theoretic techniques on the complex of disconnected graphs
@@ -33,11 +31,9 @@ With Anupam Mondal.
 
 **DOI:** [10.1016/j.exco.2025.100174](https://doi.org/10.1016/j.exco.2025.100174)
 
-**arXiv:** [2305.08086](https://arxiv.org/abs/2305.08086)
-
 ---
 
-## arXiv Preprints
+## Preprints
 
 ### 1. A combinatorial Dold theorem with a combinatorial proof
 
