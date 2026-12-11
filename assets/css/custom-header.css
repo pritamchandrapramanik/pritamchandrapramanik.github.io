@@ -366,3 +366,8 @@ progress,
         padding-right: 40px;
     }
 }
+/* Remove rounded corners from the cover photograph */
+
+.academic-cover {
+    border-radius: 0 !important;
+}
