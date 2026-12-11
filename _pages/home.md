@@ -31,8 +31,11 @@ permalink: /
 
 ## Research Interests
 <p style="text-align: center;">
+    
 - Combinatorial Topology
+    
 - Graph Theory
+</p>
 
 <h2>Research Motto</h2>
 
