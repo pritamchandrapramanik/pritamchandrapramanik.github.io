@@ -29,13 +29,13 @@ permalink: /
     <strong>constructive combinatorial approaches</strong>.
 </p>
 
-## Research Interests
-<p style="text-align: center;">
-    
-- Combinatorial Topology
-    
-- Graph Theory
-</p>
+<h2>Research Interests</h2>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; margin: 20px 0;">
+    <span>Combinatorial Topology</span>
+    <span>•</span>
+    <span>Graph Theory</span>
+</div>
 
 <h2>Research Motto</h2>
 
@@ -45,7 +45,7 @@ permalink: /
 
 <h2>Academic Profiles</h2>
 
-<div style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 18px; margin: 20px 0;">
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; font-size: 18px; margin: 20px 0;">
 
     <a href="https://scholar.google.com/citations?user=NtINJtQAAAAJ" target="_blank" rel="noopener">
         <i class="ai ai-google-scholar"></i> Google Scholar
