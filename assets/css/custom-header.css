@@ -230,3 +230,44 @@ progress,
         object-position: center 35%;
     }
 }
+
+/* Name font */
+
+.academic-profile h1 {
+    font-family: "Times New Roman", "Liberation Serif", serif;
+    font-weight: 700;
+}
+
+/* Desktop profile layout */
+
+@media (min-width: 768px) {
+
+    .academic-profile {
+        display: grid;
+        grid-template-columns: 190px minmax(0, 1fr) 190px;
+        align-items: end;
+        gap: 20px;
+        padding: 1px 25px 20px;
+    }
+
+    .academic-profile-photo {
+        margin-bottom: 0 !important;
+    }
+
+    .academic-profile h1 {
+        font-size: clamp(28px, 3.5vw, 42px);
+        font-weight: 700;
+        text-align: center;
+        margin: 0 0 15px;
+    }
+}
+
+/* Mobile profile layout */
+
+@media (max-width: 767px) {
+
+    .academic-profile h1 {
+        font-size: 28px;
+        text-align: left;
+    }
+}
